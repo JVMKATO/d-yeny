@@ -3,11 +3,18 @@ Archivos: index.html, styles.css y app.js.
 Para probarlo localmente: abre index.html con un navegador.
 Para GitHub Pages: sube los tres archivos a la raíz del repositorio y activa Settings > Pages > Deploy from a branch > main > /(root).
 
+INICIO DE SESIÓN DE DEMOSTRACIÓN:
+- Administradora: usuario admin / contraseña admin123.
+- Trabajadoras: valeria, camila o daniela / contraseña demo123.
+- Al cerrar sesión o actualizar la página, se vuelve a mostrar el login.
+- Las cuentas de nuevas trabajadoras se crean desde Administradora > Trabajadoras y usuarios.
+
 IMPORTANTE:
-- Prototipo demostrativo, no sistema real.
-- El selector superior cambia vistas; no autentica usuarios.
+- Prototipo demostrativo, no sistema real ni autenticación segura.
+- Las contraseñas de ejemplo se guardan localmente en el navegador; no usar credenciales reales.
+- Las trabajadoras solo ven el registro de servicios y sus propios registros.
+- Los pagos solo los confirma la propietaria.
 - Los datos se guardan en localStorage del navegador y no se sincronizan entre dispositivos.
-- Las trabajadoras registran servicios. Los pagos solo los confirma la propietaria.
 - La contabilidad usa criterio de caja: suma cobros confirmados y egresos efectivamente pagados.
 - Los consumos de productos se registran para revisión. No se aplica descuento automático al sueldo.
 - Las comisiones se calculan como estimación por trabajadora.
